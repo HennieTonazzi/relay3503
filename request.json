@@ -1,0 +1,28 @@
+{
+ "requests": [
+  {
+   "label": "post_typename",
+   "url": "https://api.maicoin.com/graphql",
+   "method": "POST",
+   "headers": {"content-type": "application/json"},
+   "body": {"query": "{__typename}"}
+  },
+  {
+   "label": "post_signupcheck",
+   "url": "https://api.maicoin.com/graphql",
+   "method": "POST",
+   "headers": {"content-type": "application/json"},
+   "body": {"query": "mutation SignUpCheck($account: String!) { signUpCheck(account: $account) { isGlobal } }", "variables": {"account": "test@example.com"}}
+  },
+  {
+   "label": "maxapi_tickers",
+   "url": "https://max-api.maicoin.com/api/v2/tickers",
+   "method": "GET"
+  },
+  {
+   "label": "www_home",
+   "url": "https://www.maicoin.com/",
+   "method": "GET"
+  }
+ ]
+}
